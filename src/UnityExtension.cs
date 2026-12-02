@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Reflection;
 using Oxide.Core.Extensions;
 using Oxide.Core.Unity.Plugins;
@@ -34,6 +35,8 @@ namespace Oxide.Core.Unity
         /// Gets the version of this extension
         /// </summary>
         public override VersionNumber Version => AssemblyVersion;
+
+        public override IEnumerable<string> GetPreprocessorDirectives() => new[] { "UNITY" };
 
         /// <summary>
         /// Initializes a new instance of the UnityExtension class
