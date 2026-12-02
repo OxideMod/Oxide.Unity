@@ -54,6 +54,8 @@ namespace Oxide.Core.Unity
 
             Interface.Oxide.RegisterEngineClock(() => UnityScript.RealtimeSinceStartup);
 
+            Interface.Oxide.RegisterJsonConverter(new UnityMathConverter(), UnityMathConverter.Types);
+
             // Register our MonoBehaviour
             UnityScript.Create();
         }
